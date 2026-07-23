@@ -1,0 +1,8 @@
+name: demo-ashu
+on: workflow_dispatch
+jobs:
+  demo-1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: demo-step
+        run: echo "welcome demo 1"
