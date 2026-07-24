@@ -1,10 +1,13 @@
-name: demo-ashu
+name: demo-2
 on: workflow_dispatch
 jobs:
-  demo-1:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: demo-step
-        run: |
-          echo "welcome demo 1"
-          echo "hi ashok"
+      - name: build step
+        run: echo "hii ashok"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test step
+        run: echo "how are you ashok"
