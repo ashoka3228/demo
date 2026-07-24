@@ -8,6 +8,7 @@ jobs:
         run: echo "hii ashok"
   test:
     runs-on: ubuntu-latest
+    needs: build
     steps:
       - name: test step
         run: echo "how are you ashok"
