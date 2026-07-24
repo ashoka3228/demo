@@ -5,4 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: demo-step
-        run: echo "welcome demo 1"
+        run: |
+          echo "welcome demo 1"
+          echo "hi ashok"
